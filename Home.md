@@ -1,5 +1,11 @@
 Welcome to the neon4cast-server wiki!
 
+Go to Godaddy.com (or domain service)
+
+Add subdomains: https://www.godaddy.com/help/create-a-subdomain-4080
+
+
+
 Set environment variable
 
 export EFI=/flare
