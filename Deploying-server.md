@@ -1,7 +1,9 @@
+In your home directory
+
+```
 mkdir ~/eco4cast
 
 ## Clone over the repos, if they do not yet exist
-```
 cd ~/eco4cast
 git clone https://github.com/rqthomas/neon4cast-server
 cd ~/eco4cast/neon4cast-server
