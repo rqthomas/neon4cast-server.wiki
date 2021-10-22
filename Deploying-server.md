@@ -11,15 +11,15 @@ echo "MINIO_ACCESS_KEY=flare" > config/minio_env.sh
 echo "MINIO_SECRET_KEY=<insert>" >> config/minio_env.sh
 echo "PASSWORD=<insert>" > config/rstudio_env.sh
 echo "root=TRUE" >> config/rstudio_env.sh
-echo "EFI=/data" > .env
+echo "S3BASE=/data/flare" > .env
 
 
 cd ~/eco4cast
 git clone https://github.com/eco4cast/neon4cast-shiny
 
 
-mkdir ~/eco4cast/scripts
-cd ~/eco4cast/scripts
+mkdir ~/eco4cast/rstudio
+#cd ~/eco4cast/scripts
 ## rsync'd these over fow now
 
 
