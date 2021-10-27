@@ -10,8 +10,6 @@ Caddy (in this context) is being used as a reverse proxy, it sits on port 80 and
 
 Use the /data folder for anything you're mounting into the container, you own that directory and it has 1TB of storage mounted.
 
-I dropped a very basic example using the data directory into the folder compose-example in your home directory.
-
 Named volumes will also be stored on /data if you want to use those instead https://docs.docker.com/compose/compose-file/compose-file-v3/#volumes
 
 
@@ -20,9 +18,6 @@ Set environment variable
 
 export EFI=/flare
 
-To restart
-
-`docker-compose restart rstudio`
 
 added shiny user to staff group.  (apparently we did that for rstudio user but not shiny user).  try now
 12:08
@@ -30,13 +25,3 @@ added shiny user to staff group.  (apparently we did that for rstudio user but n
 
 
 (once you install the minio client and add the server credentials, this is quick:
-```
-mc mb ecoforecast/analysis
-mc policy set download ecoforecast/analysis
-
-mc mb ecoforecast/drivers
-mc policy set download ecoforecast/drivers
-
-mc mb ecoforecast/
-mc policy set download ecoforecast/forecasts
-```
