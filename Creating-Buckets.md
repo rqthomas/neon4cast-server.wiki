@@ -2,7 +2,7 @@
 docker pull minio/mc
 docker run -it --entrypoint=/bin/sh minio/mc
 
-mc alias set ecoforecast https://data.rquinnthomas.com <KEY> <PASSWORD>
+mc alias set ecoforecast https://s3.flare-forecast.org <KEY> <PASSWORD>
 
 mc mb ecoforecast/analysis
 mc policy set download ecoforecast/analysis
